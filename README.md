@@ -9,6 +9,12 @@
 Aplicação Kanban **100% frontend**, rápida, responsiva e sem dependência de servidor, banco de dados ou serviços pagos — com múltiplos projetos, categorias personalizadas, salvamento automático local e backups padronizados em JSON.
 
 <p>
+  <a href="https://pedroanjosps.github.io/kanbasso/">
+    <img src="https://img.shields.io/badge/Acessar%20Kanbasso%20Online-7c3aed?style=for-the-badge&logo=githubpages&logoColor=white" alt="Acessar Kanbasso Online" />
+  </a>
+</p>
+
+<p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=0f172a" alt="JavaScript" />
@@ -17,6 +23,12 @@ Aplicação Kanban **100% frontend**, rápida, responsiva e sem dependência de 
 </p>
 
 </div>
+
+---
+
+## 🔗 Acesso online
+
+👉 **[https://pedroanjosps.github.io/kanbasso/](https://pedroanjosps.github.io/kanbasso/)**
 
 ---
 
@@ -82,7 +94,7 @@ Antes de substituir os dados existentes, o Kanbasso valida toda a estrutura do J
 ## 📁 Estrutura do projeto
 
 ```text
-projeto-kanban/
+kanbasso/
 ├── assets/
 │   ├── kanbasso-logo.png  # Mascote / logo oficial do Kanbasso
 │   └── favicon.png        # Ícone da aba do navegador (favicon)
@@ -101,7 +113,7 @@ O projeto não utiliza frameworks, bundlers nem dependências externas:
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/PedroAnjosPS/projeto-kanban.git
+   git clone https://github.com/PedroAnjosPS/kanbasso.git
    ```
 2. Abra o arquivo `index.html` diretamente no navegador **ou** utilize a extensão **Live Server** no VS Code (recomendado para habilitar a **File System Access API** em `localhost`).
 

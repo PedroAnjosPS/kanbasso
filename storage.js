@@ -6,7 +6,8 @@
 (() => {
   'use strict';
 
-  const STATE_KEY = 'kanbasso_state_v2';
+  const STATE_KEY = 'kanbasso_data_v1';
+  const OLD_KEYS = ['kanbasso_state_v2', 'antigravity_kanban_tasks_v1', 'antigravity_kanban_theme_v1'];
 
   const IDB_NAME = 'kanbasso_fs_db';
   const IDB_STORE = 'handles';
@@ -184,6 +185,13 @@
   // =========================================================================
 
   function loadState() {
+    // Limpa chaves antigas de testes anteriores caso ainda existam no navegador
+    try {
+      OLD_KEYS.forEach((key) => localStorage.removeItem(key));
+    } catch {
+      // Ignora restrição local
+    }
+
     try {
       const raw = localStorage.getItem(STATE_KEY);
       if (!raw) {
